@@ -1,0 +1,187 @@
+/* ==========================================================================
+ * 快速跳转 (quick-jump)
+ * 全部使用 Obsidian CSS 变量，自动适配明暗主题。
+ *   · qj--     面板候选项
+ *   · qjset--  设置面板
+ * ========================================================================== */
+
+/* ---------- 面板候选项 ---------- */
+
+.qj--suggestion .qj--row {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+.qj--suggestion .qj--icon {
+	flex: 0 0 auto;
+	width: 20px;
+	font-size: 16px;
+	line-height: 1.4;
+	text-align: center;
+}
+
+.qj--suggestion .qj--text {
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.qj--suggestion .qj--title {
+	color: var(--text-normal);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.qj--suggestion .qj--subtitle {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+/* 行右侧的置顶图钉 */
+.qj--suggestion button.qj--pin {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 26px;
+	width: 26px;
+	height: 26px;
+	min-height: 0;
+	--input-height: auto;
+	margin-left: auto;
+	padding: 0;
+	color: var(--text-faint);
+	background-color: transparent;
+	border: none;
+	box-shadow: none;
+	border-radius: var(--radius-s);
+	cursor: pointer;
+}
+
+.qj--suggestion button.qj--pin:hover {
+	color: var(--text-normal);
+	background-color: var(--background-modifier-hover);
+}
+
+.qj--suggestion button.qj--pin.is-on {
+	color: var(--text-accent);
+}
+
+.qj--suggestion button.qj--pin .svg-icon {
+	width: 15px;
+	height: 15px;
+}
+
+/* ---------- 设置面板：置顶文件 ---------- */
+
+.qjset--Pins {
+	margin-bottom: 12px;
+}
+
+.qjset--Empty {
+	padding: 8px 2px;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+}
+
+.qjset--PinRow {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 6px 8px;
+	border-radius: var(--radius-s);
+}
+
+.qjset--PinRow:hover {
+	background-color: var(--background-modifier-hover);
+}
+
+.qjset--PinRow.is-missing .qjset--PinName {
+	color: var(--text-faint);
+	text-decoration: line-through;
+}
+
+.qjset--PinIcon {
+	display: inline-flex;
+	align-items: center;
+	color: var(--text-muted);
+}
+
+.qjset--PinText {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.qjset--PinName {
+	font-size: var(--font-ui-small);
+	color: var(--text-normal);
+}
+
+.qjset--PinPath {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.qjset--PinRow button.qjset--Btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 28px;
+	width: 28px;
+	height: 28px;
+	min-height: 0;
+	--input-height: auto;
+	padding: 0;
+	color: var(--text-faint);
+	background-color: transparent;
+	border: none;
+	box-shadow: none;
+	border-radius: var(--radius-s);
+	cursor: pointer;
+}
+
+.qjset--PinRow button.qjset--Btn:hover:not(:disabled) {
+	color: var(--text-normal);
+	background-color: var(--background-modifier-hover);
+}
+
+.qjset--PinRow button.qjset--Btn.is-danger:hover {
+	color: var(--text-error);
+}
+
+.qjset--PinRow button.qjset--Btn:disabled {
+	opacity: 0.3;
+	cursor: default;
+}
+
+.qjset--PinRow button.qjset--Btn .svg-icon {
+	width: 15px;
+	height: 15px;
+}
+
+button.qjset--Add {
+	height: auto;
+	min-height: 0;
+	--input-height: auto;
+	padding: 5px 10px;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	background-color: transparent;
+	border: 1px dashed var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	box-shadow: none;
+	cursor: pointer;
+}
+
+button.qjset--Add:hover {
+	color: var(--text-normal);
+	background-color: var(--background-modifier-hover);
+}

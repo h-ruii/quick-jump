@@ -1,0 +1,10 @@
+{
+	"id": "quick-jump",
+	"name": "Quick Jump",
+	"version": "5.2.0",
+	"minAppVersion": "1.4.0",
+	"description": "Jump anywhere in your vault from one panel: fuzzy-match file names, aliases, paths and headings, browse folder by folder, and pin files or folders to the top.",
+	"author": "h-ruii",
+	"authorUrl": "https://github.com/h-ruii",
+	"isDesktopOnly": false
+}
