@@ -4,6 +4,8 @@
 
 One panel to jump anywhere in your vault: files, headings and folders.
 
+![Searching "plan": file names first, then path matches, headings and folders](https://raw.githubusercontent.com/h-ruii/quick-jump/main/docs/search.png)
+
 ## Features
 
 - **Fuzzy search with sensible ranking.** Matches are ranked by *where* they match: file name first, then aliases, then path, then headings. Searching `home` shows the note called “Home” before a note that merely contains a `## Home` heading.
@@ -13,6 +15,8 @@ One panel to jump anywhere in your vault: files, headings and folders.
 - **Pin anything quickly.** Click the pin on the right of a row, press <kbd>⌘/Ctrl</kbd>+<kbd>P</kbd> on the highlighted row, or use *Manage pins…* to search the whole vault. Pins follow files and folders when they are renamed or moved.
 - **Respects “Excluded files”** (Settings → Files and links): excluded paths never show up in results.
 - **English and Chinese interface**, following Obsidian's language setting.
+
+![Empty input: pinned files and folders, then recent files](https://raw.githubusercontent.com/h-ruii/quick-jump/main/docs/pinned-and-recent.png)
 
 ## Usage
 

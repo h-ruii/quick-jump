@@ -4,6 +4,8 @@
 
 一个面板跳到库里任意位置：文件、标题、文件夹。
 
+![搜索 plan：文件名匹配在前，其次是路径、标题和文件夹](https://raw.githubusercontent.com/h-ruii/quick-jump/main/docs/search.png)
+
 ## 功能
 
 - **模糊匹配，按匹配位置排序**：文件名优先，其次别名、路径，最后是笔记里的标题。搜「主页」时，名叫「主页」的笔记排在只含 `## 主页` 标题的笔记前面。
@@ -13,6 +15,8 @@
 - **随手置顶**：点行右侧的图钉、在高亮的行上按 <kbd>⌘/Ctrl</kbd>+<kbd>P</kbd>，或者用「管理置顶…」搜全库。文件或文件夹改名、移动后，置顶会跟着走。
 - **遵守「排除的文件」**（设置 → 文件与链接）：被排除的路径不会出现在候选里。
 - **中英双语界面**，跟随 Obsidian 的语言设置。
+
+![输入框为空时：置顶的文件 / 文件夹，然后是最近打开的文件](https://raw.githubusercontent.com/h-ruii/quick-jump/main/docs/pinned-and-recent.png)
 
 ## 用法
 
